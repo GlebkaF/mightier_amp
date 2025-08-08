@@ -1,0 +1,51 @@
+{
+  "product_id": 1,
+  "version": 0,
+  "noise_gate": {
+    "enabled": true,
+    "threshold": 40,
+    "sustain": 50
+  },
+  "efx": {
+    "enabled": false,
+    "type": "Boost",
+    "var1": 64,
+    "var2": 64,
+    "var3": 64
+  },
+  "amp": {
+    "type": "Twin Verb",
+    "gain": 78,
+    "level": 80,
+    "bass": 64,
+    "mid": 64,
+    "treble": 64,
+    "tone": 68
+  },
+  "cab": {
+    "type": "V1960",
+    "gain": 100
+  },
+  "mod": {
+    "type": "Chorus",
+    "enabled": true,
+    "rate": 30,
+    "depth": 60,
+    "mix": 40
+  },
+  "delay": {
+    "type": "Analog Delay",
+    "enabled": true,
+    "time": 40,
+    "feedback": 50,
+    "mix": 30
+  },
+  "reverb": {
+    "type": "Room",
+    "enabled": true,
+    "decay": 45,
+    "damp": 20,
+    "mix": 35
+  }
+}
+
